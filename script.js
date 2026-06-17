@@ -54,7 +54,7 @@ function checkWinner() {
     }
 
     if (roundWon) {
-        statusText.textContent = `Player ${currentPlayer} wins!`;
+        statusText.textContent = `Congratulations! Player ${currentPlayer} wins!`;
         isGameActive = false;
         winningCells.forEach(index => {
             cells[index].classList.add('win');
